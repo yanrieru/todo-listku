@@ -1,5 +1,9 @@
 import React, { useState } from "react";
 import { Todo } from "../types/todo";
+import { IoMdSave } from "react-icons/io";
+import { MdCancel } from "react-icons/md";
+import { FaEdit } from "react-icons/fa";
+import { FaTrash } from "react-icons/fa";
 
 interface TodoItemProps {
   todo: Todo;
@@ -71,14 +75,14 @@ export default function TodoItem({ todo, onDelete, onToggle, onEdit }: TodoItemP
                 className="px-3 py-1 text-sm font-medium text-green-600 hover:bg-green-50 rounded
                            transition-colors duration-200"
               >
-                Save
+                <IoMdSave className="text-xl"/>
               </button>
               <button
                 onClick={handleCancel}
                 className="px-3 py-1 text-sm font-medium text-red-500 hover:bg-red-50 rounded
                            transition-colors duration-200"
               >
-                Cancel
+                <MdCancel className="text-xl"/>
               </button>
             </>
           ) : (
@@ -88,14 +92,14 @@ export default function TodoItem({ todo, onDelete, onToggle, onEdit }: TodoItemP
                 className="px-3 py-1 text-sm font-medium text-yellow-500 hover:bg-yellow-50 rounded
                            transition-colors duration-200"
               >
-                Edit
+                <FaEdit className="text-xl"/>
               </button>
               <button
                 onClick={() => onDelete(todo.id)}
                 className="px-3 py-1 text-sm font-medium text-red-500 hover:bg-red-50 rounded
                            transition-colors duration-200"
               >
-                Delete
+                <FaTrash className="text-xl" />
               </button>
             </>
           )}

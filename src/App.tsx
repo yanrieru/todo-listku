@@ -6,6 +6,7 @@ import SearchBar from "./components/SearchBar";
 import "./index.css";
 import { motion } from "framer-motion";
 import type { Todo, FilterType } from "./types/todo";
+import { FaTrash } from "react-icons/fa";
 
 function App() {
   const [todos, setTodos] = useState<Todo[]>([]);
@@ -124,9 +125,9 @@ function App() {
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
           onClick={clearCompleted}
-          className="z-50 fixed bottom-6 right-6 px-3 py-4 rounded-full shadow-lg bg-red-500 text-white text-[15px] font-semibold hover:bg-red-600"
+          className="z-50 fixed bottom-6 right-6 px-4 py-4 rounded-full shadow-lg bg-red-500 text-white hover:bg-red-600"
         >
-          Clear
+           <FaTrash className="text-xl" />
         </motion.button>
       </div>
     </div>
