@@ -33,7 +33,7 @@ export default function TodoItem({ todo, onDelete, onToggle, onEdit }: TodoItemP
           checked={todo.completed}
           onChange={() => onToggle(todo.id)}
           className="w-4 h-4 text-blue-400 border-gray-300 rounded
-                     focus:ring-blue-400 focus:ring-2"
+                     focus:ring-blue-400"
         />
 
         <div className="flex-1 min-w-0">

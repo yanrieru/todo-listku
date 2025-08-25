@@ -7,14 +7,12 @@ function TodoForm({ addTodo }: TodoFormProps) {
   // State untuk menyimpan teks input
   const [text, setText] = useState<string>("");
 
-  // Fungsi saat form disubmit
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault(); // mencegah reload halaman
+    e.preventDefault();
 
-    if (text.trim() === "") return; // jika kosong, hentikan
-
-    addTodo(text);   // kirim teks ke fungsi addTodo dari App.jsx
-    setText("");     // reset input setelah submit
+    if (text.trim() === "") return;
+    addTodo(text); 
+    setText(""); 
   };
 
   return (
